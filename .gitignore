@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.json
+lab-1-487809-5773a766cc0e.json
+gcp_lab3_key

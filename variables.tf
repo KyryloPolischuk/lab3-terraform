@@ -1,0 +1,15 @@
+variable "project_id" { type = string }
+variable "region" { default = "europe-central2" }
+variable "zone_a" { default = "europe-central2-a" }
+variable "zone_b" { default = "europe-central2-b" }
+variable "vpc_cidr" { type = string }
+variable "subnet_a_cidr" { type = string }
+variable "subnet_b_cidr" { type = string }
+variable "web_port" { type = number }
+variable "server_name" { type = string }
+variable "doc_root" { type = string }
+variable "surname" { type = string }
+variable "name" { type = string }
+variable "variant_num" { type = string }
+variable "ssh_user" { type = string }
+variable "ssh_pub_key_path" { type = string }
